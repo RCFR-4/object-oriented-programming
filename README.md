@@ -1,4 +1,4 @@
-# C#
+# Object-Oriented Programming
 
 Object-oriented programming in C#.
 
