@@ -1,4 +1,4 @@
-// Create a notification interface and use it to send email and SMS notifications.
+// Create a notification interface and use it to simulate email and SMS notifications.
 
 EmailNotification e1 = new EmailNotification();
 e1.EmailAddress = "cliente@email.com";

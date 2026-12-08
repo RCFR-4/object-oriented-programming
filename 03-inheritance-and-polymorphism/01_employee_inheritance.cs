@@ -1,4 +1,4 @@
-// Create an employee and a manager to demonstrate inheritance of properties and methods.
+// Create a manager derived from an employee class to demonstrate inheritance of properties and methods.
 
 Manager m1 = new Manager();
 m1.Name = "Carlos";

@@ -1,4 +1,4 @@
-// Create a static generic method to compare values of different types.
+// Create a static generic method to compare two values of the same type and demonstrate its use with different types.
 
 Console.WriteLine("---Comparisons---");
 Console.WriteLine($"Integers equal: {Comparer.AreEqual<int>(10, 10)}");
