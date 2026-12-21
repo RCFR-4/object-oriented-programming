@@ -1,5 +1,7 @@
 # Object-Oriented Programming
 
+[English](README.md) | [Português (Brasil)](README.pt-BR.md)
+
 Object-oriented programming in C#.
 
 ## Objective
